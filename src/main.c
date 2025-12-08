@@ -153,7 +153,6 @@ int main(void) {
 
     for (int i = 0; i < main_memory.num_proc; ++i) {
         process* p = &proc_array[i];
-        printf("Added process %d to array with size: %d KB and lifetime %d\n", p->pid, p->size, p->lifetime);
         enqueue(&q, p);
     }
 
